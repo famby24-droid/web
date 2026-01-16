@@ -1,0 +1,18 @@
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    border-radius: 12px;
+}
+
+.image-box .text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    max-width: 80%;
+}

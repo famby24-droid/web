@@ -1,0 +1,33 @@
+header {
+    background-color: #0b3c5d;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 40px;
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Главная страница */
+main {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
